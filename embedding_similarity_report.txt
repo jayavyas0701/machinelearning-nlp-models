@@ -1,0 +1,13 @@
+EXTRA CREDIT — Embedding Style Similarity Report
+Model: all-MiniLM-L6-v2 (sentence-transformers)
+Poets: Charles Bukowski vs William Shakespeare
+============================================================
+
+Overall style similarity: 0.6394
+
+Top 5 most similar cross-poet poem pairs:
+  0.4605  |  'eat your heart out' vs 'Sonnet 73: That time of year thou mayst in me behold'
+  0.4152  |  'the genius of the crowd' vs 'Sonnet 66: Tired with all these, for restful death I cry'
+  0.4146  |  'the crunch' vs 'Sonnet 1: From fairest creatures we desire increase'
+  0.4121  |  'eat your heart out' vs 'Sonnet 1: From fairest creatures we desire increase'
+  0.4099  |  'the crunch' vs 'Sonnet 66: Tired with all these, for restful death I cry'
